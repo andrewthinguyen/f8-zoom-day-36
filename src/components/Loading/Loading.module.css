@@ -1,0 +1,23 @@
+﻿.loading {
+  display: inline-flex;
+  align-items: center;
+
+  --size: 28px;
+  --thickness: 3px;
+  color: #0f172a;
+}
+
+.spinner {
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  border: var(--thickness) solid rgba(15, 23, 42, 0.15);
+  border-top-color: currentColor;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
